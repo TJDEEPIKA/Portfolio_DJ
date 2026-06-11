@@ -38,7 +38,7 @@ export function Navbar() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-white/90 dark:bg-gray-900/90 backdrop-blur-md shadow-lg'
+          ? 'bg-white/95 dark:bg-gray-900/95 backdrop-blur-md shadow-2xl border-b border-gray-200 dark:border-gray-700'
           : 'bg-transparent'
       }`}
     >
@@ -47,7 +47,7 @@ export function Navbar() {
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
-            className="text-2xl font-bold text-green-600 dark:text-green-400"
+            className="text-2xl font-bold bg-gradient-to-r from-green-600 to-blue-600 dark:from-green-400 dark:to-blue-400 bg-clip-text text-transparent"
           >
             DJ
           </motion.div>
@@ -65,14 +65,15 @@ export function Navbar() {
                   e.preventDefault();
                   scrollToSection(item.href);
                 }}
-                className="text-gray-700 dark:text-gray-300 hover:text-green-600 dark:hover:text-green-400 transition-colors cursor-pointer"
+                className="relative text-slate-700 dark:text-slate-300 hover:text-green-600 dark:hover:text-green-400 transition-colors cursor-pointer font-medium"
               >
                 {item.name}
+                <span className="absolute left-0 -bottom-1 h-0.5 w-full scale-x-0 bg-gradient-to-r from-green-600 to-blue-600 transition-transform duration-300 origin-left group-hover:scale-x-100"></span>
               </motion.a>
             ))}
             <button
               onClick={toggleTheme}
-              className="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors"
+              className="p-2 rounded-full bg-slate-100 dark:bg-gray-800 hover:bg-slate-200 dark:hover:bg-gray-700 transition-colors shadow-sm"
               aria-label="Toggle theme"
             >
               {theme === 'light' ? (

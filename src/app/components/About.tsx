@@ -27,10 +27,10 @@ export function About() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-4">
+          <h2 className="text-4xl sm:text-5xl font-bold text-slate-900 dark:text-white mb-4">
             About <span className="text-green-600 dark:text-green-400">Me</span>
           </h2>
-          <div className="w-20 h-1 bg-green-600 mx-auto rounded-full"></div>
+          <div className="mx-auto w-24 h-1 rounded-full bg-gradient-to-r from-green-500 to-teal-500"></div>
         </motion.div>
 
         <motion.div
@@ -41,27 +41,27 @@ export function About() {
           className="grid gap-12"
         >
           <motion.div variants={itemVariants} className="space-y-6">
-            <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
+            <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed bg-gradient-to-r from-green-50 to-blue-50 dark:from-gray-800 dark:to-gray-800 p-6 rounded-xl border border-green-200 dark:border-gray-700">
               I'm a <span className="font-semibold text-green-600 dark:text-green-400">B.Tech Information Technology</span> student at 
               National Engineering College, passionate about building innovative web applications and solving complex programming problems.
             </p>
 
-            <div className="space-y-4">
-              <div className="flex items-start gap-4 p-4 bg-green-50 dark:bg-gray-800 rounded-lg">
-                <Code className="w-6 h-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-1" />
+            <div className="grid gap-4 md:grid-cols-2">
+              <div className="flex items-start gap-4 p-5 bg-white dark:bg-gray-950 border border-slate-200 dark:border-gray-800 rounded-3xl shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <Code className="w-7 h-7 text-green-600 dark:text-green-400 flex-shrink-0 mt-1" />
                 <div>
-                  <h4 className="font-semibold text-gray-900 dark:text-white mb-1">Passionate Developer</h4>
-                  <p className="text-gray-600 dark:text-gray-400">
+                  <h4 className="font-semibold text-slate-900 dark:text-white mb-2">Passionate Developer</h4>
+                  <p className="text-slate-600 dark:text-slate-400">
                     Experienced in building responsive web applications using modern technologies like React JS, Node JS, and databases.
                   </p>
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 p-4 bg-green-50 dark:bg-gray-800 rounded-lg">
-                <Trophy className="w-6 h-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-1" />
+              <div className="flex items-start gap-4 p-5 bg-white dark:bg-gray-950 border border-slate-200 dark:border-gray-800 rounded-3xl shadow-sm hover:shadow-lg transition-shadow duration-300">
+                <Trophy className="w-7 h-7 text-green-600 dark:text-green-400 flex-shrink-0 mt-1" />
                 <div>
-                  <h4 className="font-semibold text-gray-900 dark:text-white mb-1">Award Winner</h4>
-                  <p className="text-gray-600 dark:text-gray-400">
+                  <h4 className="font-semibold text-slate-900 dark:text-white mb-2">Award Winner</h4>
+                  <p className="text-slate-600 dark:text-slate-400">
                     Multiple project expo awards and active participation in technical events and competitions.
                   </p>
                 </div>
