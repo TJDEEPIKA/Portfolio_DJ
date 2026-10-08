@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
 import { Download, Mail, ChevronDown } from 'lucide-react';
 import dpImage from '../../imports/DP.png.jpeg';
-import resumeFile from '../../imports/DEEPIKA J_Profile_2315039.pdf';
+import resumeFile from '../../imports/DEEPIKA_J_RESUME_2315039.pdf';
 
 export function Hero() {
   const [text, setText] = useState('');

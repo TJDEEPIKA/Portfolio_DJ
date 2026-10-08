@@ -4,7 +4,7 @@ import { Users, Edit, Heart } from 'lucide-react';
 export function Leadership() {
   const activities = [
     {
-      role: 'Technical Executive',
+      role: 'Secretary',
       organization: 'Computer Society of India',
       icon: Users,
       color: 'from-purple-500 to-purple-600',

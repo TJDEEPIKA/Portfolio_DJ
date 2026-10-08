@@ -72,11 +72,11 @@ export function About() {
               <h4 className="font-semibold text-gray-900 dark:text-white mb-3">Quick Stats</h4>
               <div className="grid grid-cols-3 gap-4">
                 <div className="text-center p-4 bg-gradient-to-br from-green-500 to-green-600 rounded-lg text-white">
-                  <p className="text-3xl font-bold">8.05</p>
+                  <p className="text-3xl font-bold">8.09</p>
                   <p className="text-sm text-green-100">CGPA</p>
                 </div>
                 <div className="text-center p-4 bg-gradient-to-br from-green-500 to-green-600 rounded-lg text-white">
-                  <p className="text-3xl font-bold">5+</p>
+                  <p className="text-3xl font-bold">2+</p>
                   <p className="text-sm text-green-100">Projects</p>
                 </div>
                 <div className="text-center p-4 bg-gradient-to-br from-green-500 to-green-600 rounded-lg text-white">

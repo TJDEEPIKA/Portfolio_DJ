@@ -29,7 +29,7 @@ export function Projects() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-4">
-            Featured <span className="bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent">Projects</span>
+            Featured <span className="bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent">Project</span>
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-green-600 to-blue-600 mx-auto rounded-full"></div>
         </motion.div>
